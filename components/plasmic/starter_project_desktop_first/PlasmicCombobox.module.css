@@ -1,0 +1,62 @@
+.ariaComboBox:global(.__wab_instance) {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  row-gap: var(--token-uZ4_khX_Do2x);
+  min-width: 0;
+}
+.ariaComboBox[data-disabled][data-disabled]:global(.__wab_instance) {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+.freeBox {
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  align-items: stretch;
+  justify-content: flex-start;
+}
+.ariaInput:global(.__wab_instance) {
+  box-shadow: inset 0px 0px 0px 1px var(--token-19KMM3EyYNLX);
+  width: 100%;
+  font-size: var(--token-ok11_2J13xHo);
+  line-height: var(--token-w7prYa8UNjb9);
+  outline-style: none;
+  min-width: 0;
+  border-radius: var(--token-gBM6Rkc-zUZ8);
+  padding: var(--token-gBM6Rkc-zUZ8) var(--token-mgC9J1--ZTLJ)
+    var(--token-gBM6Rkc-zUZ8) var(--token-rokYTgW4V5de);
+  border-style: none;
+}
+.ariaButton:global(.__wab_instance) {
+  box-sizing: border-box;
+  cursor: pointer;
+  object-fit: cover;
+  background: none;
+  position: absolute;
+  right: 0;
+  width: var(--token-mgC9J1--ZTLJ);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: var(--token-mgC9J1--ZTLJ);
+  flex-shrink: 0;
+  border-radius: var(--token-gBM6Rkc-zUZ8);
+  border: 1px none black;
+}
+.svg {
+  width: var(--token-tmgVZY-jKZcQ);
+  height: var(--token-tmgVZY-jKZcQ);
+}
+.description:global(.__wab_instance):global(.__wab_instance) {
+  position: relative;
+}
+.text__ptHls {
+  position: relative;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  min-width: 0;
+}

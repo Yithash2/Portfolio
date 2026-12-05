@@ -1,0 +1,97 @@
+.ariaDialogTrigger:global(.__wab_instance) {
+  position: relative;
+}
+.svg___0Gjye {
+  position: relative;
+  height: 1em;
+}
+.svg__ugSu {
+  position: relative;
+  height: 1em;
+}
+.ariaModal:global(.__wab_instance) {
+  background: var(--token-XMZn8MBJ-BDb);
+  display: block;
+  color: var(--token-weYNBdWxueU6);
+  font-family: var(--token-koswHZCz__du);
+  font-size: var(--token-ok11_2J13xHo);
+  line-height: var(--token-w7prYa8UNjb9);
+  outline-style: none;
+  box-shadow: 0px 24px 48px -12px #00000040;
+  border-radius: var(--token-tmgVZY-jKZcQ);
+}
+.pcls_nncZxBrPndFx {
+  background: var(--token-kFJGEq9yIxDy);
+  left: 0px;
+  top: 0px;
+  z-index: 10;
+  position: fixed;
+  right: 0px;
+  bottom: 0px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  outline: none;
+}
+.ariaDialog:global(.__wab_instance) {
+  max-width: 90vw;
+  object-fit: cover;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  outline-style: none;
+}
+.h3__mNfHh {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  font-weight: 700;
+  font-size: var(--token-DY434Lgj2joq);
+  min-width: 0;
+  padding: var(--token-9ju3HZjJly3R);
+}
+.scrollableContent {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: stretch;
+  justify-content: flex-start;
+  overflow: auto;
+  padding-left: var(--token-9ju3HZjJly3R);
+  padding-right: var(--token-9ju3HZjJly3R);
+}
+.freeBox__oqEu1 {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: flex-start;
+  justify-content: flex-start;
+  row-gap: var(--token-I4js54mqF8tM);
+}
+.text__oJfIn {
+  position: relative;
+}
+.freeBox___7DJoX {
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  min-width: 0;
+  padding: var(--token-9ju3HZjJly3R);
+}
+.svg__rlKa7 {
+  position: relative;
+  height: 1em;
+}
+.text__sFrHp {
+  padding-left: 0px;
+}
+.svg__mEyk {
+  position: relative;
+  height: 1em;
+}

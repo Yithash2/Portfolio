@@ -1,0 +1,177 @@
+.root {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  height: 417px;
+  max-width: 100%;
+  column-gap: 20px;
+  overflow: auto;
+  position: relative;
+  min-width: 0;
+  padding: 33px;
+}
+@media (min-width: 0px) and (max-width: 768px) {
+  .root {
+    min-height: 241px;
+    max-height: 417px;
+    height: 100%;
+  }
+}
+.section__cNcLf {
+  animation: none;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  width: 100%;
+  padding-left: 0;
+  padding-right: 0;
+  background: #ffffff;
+  max-width: 100%;
+  min-width: 100%;
+  height: 41.77%;
+  min-height: 100%;
+  max-height: 100%;
+  overflow: hidden;
+  position: relative;
+  grid-template-columns:
+    var(--plsmc-viewport-gap) 1fr minmax(0, var(--plsmc-wide-chunk))
+    min(
+      var(--plsmc-standard-width),
+      calc(100% - var(--plsmc-viewport-gap) - var(--plsmc-viewport-gap))
+    )
+    minmax(0, var(--plsmc-wide-chunk)) 1fr var(--plsmc-viewport-gap);
+}
+.section__cNcLf > * {
+  grid-column: 4;
+}
+.sectionopenProject_project3__cNcLfKgKo7 > * {
+  grid-column: 4;
+}
+.img__mv5T2 {
+  animation: none;
+  object-fit: cover;
+  max-width: 100%;
+  width: 100%;
+  justify-self: center;
+  object-position: center center;
+  height: 100%;
+  transform: none;
+  min-height: 100%;
+  max-height: 100%;
+  flex-grow: 1;
+  flex-shrink: 1;
+  min-width: 100%;
+  grid-column-start: 3 !important;
+  grid-column-end: -3 !important;
+  margin: 0px;
+}
+.img__mv5T2 > picture > img {
+  object-fit: cover;
+  object-position: center center;
+}
+.section__v1Nuq {
+  animation: none;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  width: 100%;
+  padding-left: 0;
+  padding-right: 0;
+  background: #ffffff;
+  max-width: 100%;
+  min-width: 100%;
+  height: 41.77%;
+  min-height: 100%;
+  max-height: 100%;
+  overflow: hidden;
+  position: relative;
+  grid-template-columns:
+    var(--plsmc-viewport-gap) 1fr minmax(0, var(--plsmc-wide-chunk))
+    min(
+      var(--plsmc-standard-width),
+      calc(100% - var(--plsmc-viewport-gap) - var(--plsmc-viewport-gap))
+    )
+    minmax(0, var(--plsmc-wide-chunk)) 1fr var(--plsmc-viewport-gap);
+}
+.section__v1Nuq > * {
+  grid-column: 4;
+}
+.sectionopenProject_project3__v1NuqKgKo7 > * {
+  grid-column: 4;
+}
+.img__aYPsr {
+  animation: none;
+  object-fit: cover;
+  max-width: 100%;
+  width: 100%;
+  justify-self: center;
+  object-position: center center;
+  height: 100%;
+  transform: none;
+  min-height: 100%;
+  max-height: 100%;
+  flex-grow: 1;
+  flex-shrink: 1;
+  min-width: 100%;
+  grid-column-start: 3 !important;
+  grid-column-end: -3 !important;
+  margin: 0px;
+}
+.img__aYPsr > picture > img {
+  object-fit: cover;
+  object-position: center center;
+}
+.section__xUz0D {
+  animation: none;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  width: 100%;
+  padding-left: 0;
+  padding-right: 0;
+  background: #ffffff;
+  max-width: 100%;
+  min-width: 100%;
+  height: 41.77%;
+  min-height: 100%;
+  max-height: 100%;
+  overflow: hidden;
+  position: relative;
+  grid-template-columns:
+    var(--plsmc-viewport-gap) 1fr minmax(0, var(--plsmc-wide-chunk))
+    min(
+      var(--plsmc-standard-width),
+      calc(100% - var(--plsmc-viewport-gap) - var(--plsmc-viewport-gap))
+    )
+    minmax(0, var(--plsmc-wide-chunk)) 1fr var(--plsmc-viewport-gap);
+}
+.section__xUz0D > * {
+  grid-column: 4;
+}
+.sectionopenProject_project3__xUz0DKgKo7 > * {
+  grid-column: 4;
+}
+.img__anBe {
+  animation: none;
+  object-fit: cover;
+  max-width: 100%;
+  width: 100%;
+  justify-self: center;
+  object-position: center center;
+  height: 100%;
+  transform: none;
+  min-height: 100%;
+  max-height: 100%;
+  flex-grow: 1;
+  flex-shrink: 1;
+  min-width: 100%;
+  grid-column-start: 3 !important;
+  grid-column-end: -3 !important;
+  margin: 0px;
+}
+.img__anBe > picture > img {
+  object-fit: cover;
+  object-position: center center;
+}

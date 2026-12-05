@@ -1,0 +1,48 @@
+.ariaDialogTrigger:global(.__wab_instance) {
+  position: relative;
+}
+.button__kWmod:global(.__wab_instance):global(.__wab_instance) {
+  max-width: 100%;
+}
+.svg___6Fecb {
+  position: relative;
+  height: 1em;
+}
+.svg___4MXwb {
+  position: relative;
+  height: 1em;
+}
+.ariaPopover:global(.__wab_instance) {
+  font-family: var(--token-koswHZCz__du);
+  font-size: var(--token-ok11_2J13xHo);
+  color: var(--token-weYNBdWxueU6);
+  line-height: var(--token-w7prYa8UNjb9);
+  box-shadow: 0px 0px 20px 0px #00000040;
+  border-radius: var(--token-I4js54mqF8tM);
+}
+.ariaDialog:global(.__wab_instance) {
+  object-fit: cover;
+  outline-style: none;
+}
+.freeBox__wjXxw {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  justify-content: flex-start;
+  background: var(--token-XMZn8MBJ-BDb);
+  align-items: flex-start;
+  width: 320px;
+  row-gap: var(--token-8TEinFZ8QVvO);
+  border-radius: var(--token-I4js54mqF8tM);
+  padding: var(--token-tmgVZY-jKZcQ);
+}
+.text___2ZsJ {
+  position: relative;
+}
+.text___47YBq {
+  position: relative;
+  font-weight: 500;
+}
+.text__jOkwe {
+  position: relative;
+}

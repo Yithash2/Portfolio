@@ -1,0 +1,98 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+  min-width: 0;
+  padding: 8px;
+}
+.freeBox__aw8D {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  justify-content: flex-start;
+  align-items: center;
+  min-width: 0;
+  padding: 8px;
+}
+.img {
+  object-fit: cover;
+  max-width: 100%;
+  width: 100%;
+  outline-color: var(--token-4Wv4HkSk9eBY);
+  min-width: 0;
+  border-radius: 2em;
+}
+.img > picture > img {
+  object-fit: cover;
+}
+.root:hover .img {
+  outline-color: var(--token-XMZn8MBJ-BDb);
+  cursor: pointer;
+  backdrop-filter: none;
+  filter: none;
+  outline-style: solid;
+  outline-width: medium;
+  box-shadow: 0px 0px 32px 5px var(--token-XMZn8MBJ-BDb);
+  -webkit-backdrop-filter: none;
+}
+.text {
+  position: relative;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  color: var(--token-XMZn8MBJ-BDb);
+  font-family: "Grenze", serif;
+  font-size: 1.5em;
+  font-weight: 900;
+  background: var(--token-qHSbZpIwW50i);
+  margin-top: 14px;
+  border-radius: 42px;
+  padding: 4px 8px;
+}
+@media (min-width: 0px) and (max-width: 768px) {
+  .text {
+    font-size: 1.25em;
+  }
+}
+.freeBox___11Jnj {
+  flex-direction: row;
+  position: absolute;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: auto;
+  height: auto;
+  max-width: 80%;
+  top: auto;
+  left: 23px;
+  column-gap: 8px;
+  bottom: 86px;
+  overflow: hidden;
+  flex-wrap: wrap-reverse;
+  display: none;
+  padding: 8px;
+}
+.root:hover .freeBox___11Jnj {
+  display: flex;
+}
+.h1 {
+  animation: var(--anim-K8aS4cD8LxJC) 1s ease 0s 1 normal none running;
+  width: auto;
+  height: auto;
+  max-width: 70%;
+  color: var(--token-5vp6YgrmmKQQ);
+  max-height: 70%;
+  background: var(--token-qHSbZpIwW50i);
+  font-family: "Grenze", serif;
+  font-size: 1.5rem;
+  border-radius: 8px;
+  padding: 4px 8px;
+  border: 2px solid var(--token-1xOXQBzmyQAw);
+}
