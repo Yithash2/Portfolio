@@ -536,7 +536,7 @@ function PlasmicHomepage__RenderFunc(props: {
                                 e instanceof TypeError ||
                                 e?.plasmicType === "PlasmicUndefinedDataError"
                               ) {
-                                return "$q.query2.data[0].data.cv.url";
+                                return "";
                               }
                               throw e;
                             }
